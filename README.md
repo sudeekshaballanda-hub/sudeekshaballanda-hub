@@ -22,27 +22,6 @@ Computer Science Student | Building real-world projects | Aspiring Software Deve
 ![](https://github-readme-streak-stats.herokuapp.com/?user=sudeekshaballanda-hub&theme=default&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sudeekshaballanda-hub&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-
-## 📚 My Top Repositories
-
-<div align="center">
-
-| Repository | Description | Stars |
-|------------|-------------|-------|
-| [🎵 vibesync](https://github.com/sudeekshaballanda-hub/vibesync) | Music & Vibe Sync Platform | ⭐ |
-| [💼 DecodeLabs-Internship](https://github.com/sudeekshaballanda-hub/DecodeLabs-Internship) | DecodeLabs Internship Projects | ⭐ |
-| [🏏 IPL-Data-Analysis](https://github.com/sudeekshaballanda-hub/IPL-Data-Analysis) | IPL Data Analytics Dashboard | ⭐ |
-| [⚖️ nyay-setu-working](https://github.com/sudeekshaballanda-hub/nyay-setu-working) | Nyay Setu - Legal Tech Platform | ⭐ |
-
-</div>
-
-<div align="center">
-  <sub>🚀 My featured projects - Click on any link to view the repository</sub>
-</div>
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 ---
 ![](https://komarev.com/ghpvc/?username=sudeekshaballanda-hub&color=blue)
 
